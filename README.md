@@ -1,16 +1,18 @@
-# OmriTweaks (version C#)
+<p align="center"><img src="prysm.png" width="128" alt="Logo de Prysm"></p>
 
-Optimisation de Windows 10/11 en un clic, adaptée à votre PC — **version stable**.
+<h1 align="center">Prysm</h1>
+
+<p align="center">Optimisation de Windows 10/11 en un clic, adaptée à votre PC — <b>version stable</b>.<br><i>Anciennement OmriTweaks.</i></p>
 
 ## Télécharger
 
-👉 [**OmriTweaks.exe** (dernière version)](https://github.com/mael71/OmriTweaks-CS-Telechargement/releases/latest/download/OmriTweaks.exe)
+👉 [**Prysm.exe** (dernière version)](https://github.com/mael71/Prysm-Telechargement/releases/latest/download/Prysm.exe)
 
 Un seul fichier, rien à installer : double-cliquez dessus. Windows demande les droits administrateur (nécessaires pour modifier les réglages du système).
 
 > Au premier lancement, Windows SmartScreen peut afficher « Windows a protégé votre ordinateur » : cliquez sur **Informations complémentaires** puis **Exécuter quand même**.
 
-## Ce que fait OmriTweaks
+## Ce que fait Prysm
 
 - **Accueil** : votre matériel, ses mesures en temps réel (processeur, mémoire, carte graphique, températures, disque, réseau, batterie) et les optimisations recommandées pour ce PC.
 - **50 optimisations** classées par composant (Processeur, Carte graphique, Mémoire, Stockage, Réseau, Windows & services), chacune avec sa fiche : ce qu'elle fait, ses risques, réversible ou non.
@@ -24,4 +26,4 @@ Windows 10 ou 11 (64 bits). Aucune autre installation.
 
 ## Fichiers
 
-Paramètres et sauvegardes dans `%APPDATA%\OmriTweaks` (partagés avec la version Python d'OmriTweaks).
+Paramètres et sauvegardes dans `%APPDATA%\Prysm` (repris automatiquement de `%APPDATA%\OmriTweaks` si vous utilisiez OmriTweaks).
