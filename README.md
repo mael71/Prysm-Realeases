@@ -2,7 +2,7 @@
 
 <h1 align="center">Prysm</h1>
 
-<p align="center">Optimisation de Windows 10/11 en un clic, adaptée à votre PC — <b>version stable</b>.<br><i>Anciennement OmriTweaks.</i></p>
+<p align="center">Optimisation de Windows 10/11 en un clic, adaptée à votre PC — <b>version bêta</b>.<br><i>Anciennement OmriTweaks.</i></p>
 
 ## Télécharger
 
